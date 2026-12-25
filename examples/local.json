@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "historicaldata-local": {
+      "command": "python",
+      "args": ["-I", "-B", "/absolute/path/to/historicaldata-mcp/mcp.py", "--root", "/absolute/path/to/dataset"]
+    }
+  }
+}

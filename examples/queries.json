@@ -1,0 +1,6 @@
+[
+  {"name":"list_files","arguments":{"limit":50}},
+  {"name":"read_csv","arguments":{"file":"day_by_symbol/TSLA_day.csv","start":"2022-08-24","end":"2022-08-25","columns":["date","close","adj_close","split"]}},
+  {"name":"summarize_csv","arguments":{"file":"minute_by_symbol/TSLA_minute.csv","start":"2022-08-25","end":"2022-08-25","group_by":"session","columns":["close"]}},
+  {"name":"summarize_csv","arguments":{"file":"day_by_date/2022-08-25_options.csv","equals":{"underlying":"SPY","type":"call","expiration":"2022-09-16"},"columns":["iv","iv_surface"]}}
+]
