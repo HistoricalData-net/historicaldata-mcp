@@ -2,6 +2,8 @@
 
 Connect an AI client to [HistoricalData.net](https://historicaldata.net/api.html) to check historical US stock and option coverage, inspect a sample or analyze downloaded CSVs. This repository includes the [local server](mcp.py), two connection templates and a runnable [integration check](check.py).
 
+[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.0.1](https://github.com/HistoricalData-net/historicaldata-mcp/releases/tag/v1.0.1)
+
 | What do you want to do? | Connection | Data used |
 | --- | --- | --- |
 | Look up a ticker, check trading dates or inspect the CSV schema | [Public MCP](#public-mcp) · Streamable HTTP | Public catalog and limited sample previews |

@@ -1,11 +1,14 @@
 cff-version: 1.2.0
-message: "Please cite this software and credit HistoricalData.net when using its data."
+message: Please cite the software version and credit the data source separately.
 type: software
-title: "HistoricalData.net MCP for local stock and option CSV analysis and public data discovery"
+title: HistoricalData.net MCP for local stock and option CSV analysis and public data discovery
 authors:
-  - name: "HistoricalData.net"
-    website: "https://historicaldata.net/"
-repository-code: "https://github.com/HistoricalData-net/historicaldata-mcp"
-version: "1.0.0"
-date-released: 2026-12-25
+- name: HistoricalData.net
+  website: https://historicaldata.net/
+repository-code: https://github.com/HistoricalData-net/historicaldata-mcp
+url: https://github.com/HistoricalData-net/historicaldata-mcp/releases/tag/v1.0.1
+abstract: Check coverage and summarize local stock and options CSV files. This documentation release adds versioned citations
+  for the research software. The local server still reports 1.0.0.
+version: 1.0.1
+date-released: 2026-12-26
 license: MIT
