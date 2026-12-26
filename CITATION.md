@@ -1,6 +1,6 @@
 # Cite this release
 
-HistoricalData.net (2026). *HistoricalData.net MCP for local stock and option CSV analysis and public data discovery* (version 1.0.1) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/historicaldata-mcp/releases/tag/v1.0.1).
+HistoricalData.net (2026). *HistoricalData.net MCP for local stock and option CSV analysis and public data discovery* (version 1.0.1) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/historicaldata-mcp/releases/tag/v1.0.1). [DOI 10.5281/zenodo.25645722](https://doi.org/10.5281/zenodo.25645722).
 
 [Download BibTeX](citation.bib) · [Citation File Format](CITATION.cff) · [Versioned source](https://github.com/HistoricalData-net/historicaldata-mcp/tree/v1.0.1)
 
@@ -12,6 +12,7 @@ HistoricalData.net (2026). *HistoricalData.net MCP for local stock and option CS
   month = dec,
   howpublished = {GitHub software release},
   note = {Version 1.0.1},
+  doi = {10.5281/zenodo.25645722},
   url = {https://github.com/HistoricalData-net/historicaldata-mcp/releases/tag/v1.0.1}
 }
 ```
